@@ -48,16 +48,6 @@ html:
   sidebar:
     collapse_level: 1  # Control sidebar collapse level
 
-# Sphinx-level configuration
-sphinx:
-  config:
-    # Bokeh emits 'application/vnd.bokehjs_load.v0+json' / '..._exec.v0+json'
-    # alongside text/html for every figure. myst-nb correctly renders the HTML
-    # but emits a warning per unknown MIME type. Suppress the noise — these
-    # MIMEs are internal trigger signals and don't carry visible content.
-    suppress_warnings:
-      - mystnb.unknown_mime_type
-
 launch_buttons:
   binderhub_url: "https://mybinder.org"  # The URL for your BinderHub (e.g., https://mybinder.org)
   colab_url: "https://colab.research.google.com"

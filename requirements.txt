@@ -1,12 +1,8 @@
 # recommended python version: 3.13 (3.10 wird seit Oktober 2026 nicht mehr gepflegt)
-bokeh
-numpy>=1.26.4,<2.4  # pysheds 0.5 nutzt np.in1d, das NumPy 2.4 entfernt hat
+numpy>=1.26.4,<2.4  # mit NumPy 2.4 sind die Notebooks noch nicht geprüft
 pandas
 scipy
 matplotlib
-pysheds
-rasterio
-jupyter_bokeh
 ipykernel
 ipywidgets
 jupyter
