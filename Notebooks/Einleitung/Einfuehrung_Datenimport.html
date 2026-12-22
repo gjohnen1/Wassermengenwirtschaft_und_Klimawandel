@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Jupyter Notebooks, Python und KI-unterstütztes Programmieren &#8212; Wasserwirtschaft und Klimawandel</title>
+    <title>Jupyter Notebooks, Python und KI-unterstütztes Programmieren &#8212; Wassermengenwirtschaft und Klimawandel</title>
   
   
   
@@ -16,82 +16,82 @@
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
     document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../_static/styles/bootstrap.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-
-  
-  <link href="../../_static/vendor/fontawesome/6.5.2/css/all.min.css?digest=dfe6caa3a7d634c4db9b" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="../../_static/vendor/fontawesome/6.5.2/webfonts/fa-regular-400.woff2" />
+  <link href="../../_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=03e43079" />
-    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=eba8b062" />
-    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="../../_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="../../_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css?v=be8a1c11" />
+    <link rel="stylesheet" type="text/css" href="../../_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="../../_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=95c83b7e" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b" />
-  <script src="../../_static/vendor/fontawesome/6.5.2/js/all.min.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="../../_static/documentation_options.js?v=9eb32ce0"></script>
     <script src="../../_static/doctools.js?v=9a2dae69"></script>
     <script src="../../_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="../../_static/copybutton.js?v=f281be69"></script>
-    <script src="../../_static/scripts/sphinx-book-theme.js?v=887ef09a"></script>
+    <script src="../../_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="../../_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="../../_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="../../_static/design-tabs.js?v=36754332"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="../../_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'Notebooks/Einleitung/Einfuehrung_Datenimport';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="../../genindex.html" />
     <link rel="search" title="Search" href="../../search.html" />
     <link rel="next" title="Hochwasserstatistik mit Python" href="../Uebung_1/Uebung_1.html" />
     <link rel="prev" title="Vorwort" href="../../Einleitung.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
   </head>
-  
-  
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
-
+  <body data-default-mode="">
   
   
   <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
     <i class="fa-solid fa-arrow-up"></i>Back to top</button>
-
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-primary-sidebar-checkbox"/>
-  <label class="overlay overlay-primary" for="pst-primary-sidebar-checkbox"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          id="pst-secondary-sidebar-checkbox"/>
-  <label class="overlay overlay-secondary" for="pst-secondary-sidebar-checkbox"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
       method="get">
@@ -99,7 +99,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -107,15 +106,59 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
-  </div>
+</form>
+  </dialog>
 
   <div class="pst-async-banner-revealer d-none">
   <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
 </div>
 
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
     </header>
   
 
@@ -124,7 +167,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -153,22 +197,18 @@
       
     
     
-    <img src="../../_static/logo_claim_en_rgb_72dpi.png" class="logo__image only-light" alt="Wasserwirtschaft und Klimawandel - Home"/>
-    <script>document.write(`<img src="../../_static/logo_claim_en_rgb_72dpi.png" class="logo__image only-dark" alt="Wasserwirtschaft und Klimawandel - Home"/>`);</script>
+    <img src="../../_static/logo_claim_en_rgb_72dpi.png" class="logo__image only-light" alt="Wassermengenwirtschaft und Klimawandel - Home"/>
+    <img src="../../_static/logo_claim_en_rgb_72dpi.png" class="logo__image only-dark pst-js-only" alt="Wassermengenwirtschaft und Klimawandel - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -179,7 +219,7 @@
                 </a>
             </li>
         </ul>
-        <p aria-level="2" class="caption" role="heading"><span class="caption-text">EINLEITUNG</span></p>
+        <p aria-level="2" class="caption" role="heading"><span class="caption-text">Einleitung</span></p>
 <ul class="current nav bd-sidenav">
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">Jupyter Notebooks, Python und KI-unterstütztes Programmieren</a></li>
 
@@ -187,19 +227,19 @@
 
 
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">UEBUNG 01</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Übung 01: Hochwasserstatistik</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../Uebung_1/Uebung_1.html">Hochwasserstatistik mit Python</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">UEBUNG 02</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Übung 02: Wehrbedienungsplan</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../Uebung_2/Uebung_2.html">Interaktiver Wehrbedienungsplan</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">RTC BLUE RIVER</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">RTC Blue River: Speicherbewirtschaftung</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../RTC_BlueRiver/BlueRiver_RTC.html">Blue River mit RTC-Tools: Reservoir-Optimierung</a></li>
 </ul>
-<p aria-level="2" class="caption" role="heading"><span class="caption-text">HAUSARBEIT</span></p>
+<p aria-level="2" class="caption" role="heading"><span class="caption-text">Hausarbeit</span></p>
 <ul class="nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="../Hausarbeit/Hausarbeit.html">Zeitbeiwertverfahren, Einheitsganglinie, Block- und detaillierte Modelle</a></li>
 </ul>
@@ -210,9 +250,14 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
@@ -391,7 +436,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -405,25 +450,17 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light"></i>
-    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark"></i>
-    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"></i>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm pst-navbar-icon search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
-<button class="sidebar-toggle secondary-toggle btn btn-sm" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <span class="fa-solid fa-list"></span>
 </button>
 </div></div>
@@ -445,8 +482,8 @@ document.write(`
                 <h2> Contents </h2>
             </div>
             <nav aria-label="Page">
-                <ul class="visible nav section-nav flex-column">
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Jupyter Notebooks, Python und KI-unterstütztes Programmieren</a><ul class="visible nav section-nav flex-column">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Jupyter Notebooks, Python und KI-unterstütztes Programmieren</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#google-colab-vorbereiten">Google Colab vorbereiten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lernziele">Lernziele</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zeitplan-richtwert">Zeitplan (Richtwert)</a></li>
@@ -454,15 +491,16 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-rolle-von-ki-in-diesem-kurs">Die Rolle von KI in diesem Kurs</a></li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-b-python-basics-auf-der-kurzstrecke">Block B — Python-Basics auf der Kurzstrecke</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-b-python-basics-auf-der-kurzstrecke">Block B — Python-Basics auf der Kurzstrecke</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#variablen-und-datentypen">1. Variablen und Datentypen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#type-casting-typen-umwandeln">2. Type-Casting — Typen umwandeln</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#funktionen">3. Funktionen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exkurs-interaktive-eingaben-und-formatierte-strings-f-strings">Exkurs: Interaktive Eingaben und formatierte Strings (f-strings)</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kontrollfluss-if-else">4. Kontrollfluss — <code class="docutils literal notranslate"><span class="pre">if</span></code> / <code class="docutils literal notranslate"><span class="pre">else</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#listen-for-schleifen-und-dictionaries">5. Listen, <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleifen und Dictionaries</a></li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-c-von-der-csv-zur-sauberen-zeitreihe">Block C — Von der CSV zur sauberen Zeitreihe</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-c-von-der-csv-zur-sauberen-zeitreihe">Block C — Von der CSV zur sauberen Zeitreihe</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bibliotheken-laden">Bibliotheken laden</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dateipfade-verstehen">Dateipfade verstehen</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#das-aktuelle-arbeitsverzeichnis">Das aktuelle Arbeitsverzeichnis</a></li>
@@ -483,7 +521,7 @@ document.write(`
 </li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-d-arbeiten-mit-github-copilot-und-chat-llms">Block D — Arbeiten mit GitHub Copilot und Chat-LLMs</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-d-arbeiten-mit-github-copilot-und-chat-llms">Block D — Arbeiten mit GitHub Copilot und Chat-LLMs</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copilot-aktivieren-einmalig">1. Copilot aktivieren (einmalig)</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copilot-inline-der-tab-workflow">2. Copilot Inline — der Tab-Workflow</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chat-llm-das-dialog-modell">3. Chat-LLM — das Dialog-Modell</a><ul class="nav section-nav flex-column">
@@ -496,7 +534,7 @@ document.write(`
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#datenschutz-und-vertraulichkeit">7. Datenschutz und Vertraulichkeit</a></li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-e-meta-reflexion-checkliste-ausblick">Block E — Meta-Reflexion, Checkliste, Ausblick</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-e-meta-reflexion-checkliste-ausblick">Block E — Meta-Reflexion, Checkliste, Ausblick</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zusammenfassung">Zusammenfassung</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#checkliste-bevor-ich-ki-code-ubernehme">Checkliste — <em>bevor</em> ich KI-Code übernehme</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ausblick-was-kommt-in-ubung-1">Ausblick — was kommt in Übung 1</a></li>
@@ -528,24 +566,24 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Colab-Setup — lokal wird diese Zelle übersprungen.</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">sys</span>
 
-<span class="k">if</span> <span class="s1">&#39;google.colab&#39;</span> <span class="ow">in</span> <span class="n">sys</span><span class="o">.</span><span class="n">modules</span><span class="p">:</span>
+<span class="k">if</span> <span class="s1">'google.colab'</span> <span class="ow">in</span> <span class="n">sys</span><span class="o">.</span><span class="n">modules</span><span class="p">:</span>
     <span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
 
-    <span class="n">REPO_DIR</span> <span class="o">=</span> <span class="s1">&#39;/content/Wassermengenwirtschaft_und_Klimawandel&#39;</span>
-    <span class="n">NB_DIR</span>   <span class="o">=</span> <span class="n">REPO_DIR</span> <span class="o">+</span> <span class="s1">&#39;/Inhalt/Notebooks/Einleitung&#39;</span>
+    <span class="n">REPO_DIR</span> <span class="o">=</span> <span class="s1">'/content/Wassermengenwirtschaft_und_Klimawandel'</span>
+    <span class="n">NB_DIR</span>   <span class="o">=</span> <span class="n">REPO_DIR</span> <span class="o">+</span> <span class="s1">'/Inhalt/Notebooks/Einleitung'</span>
 
     <span class="k">if</span> <span class="ow">not</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isdir</span><span class="p">(</span><span class="n">REPO_DIR</span><span class="p">):</span>
-        <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Colab-Setup: Repository wird geklont ...&#39;</span><span class="p">)</span>
-        <span class="n">get_ipython</span><span class="p">()</span><span class="o">.</span><span class="n">system</span><span class="p">(</span><span class="s1">&#39;git clone https://github.com/gjohnen1/Wassermengenwirtschaft_und_Klimawandel.git &#39;</span> <span class="o">+</span> <span class="n">REPO_DIR</span><span class="p">)</span>
-    <span class="c1"># Ins Notebook-Verzeichnis wechseln, damit &quot;../../Projekt_Daten&quot;</span>
+        <span class="nb">print</span><span class="p">(</span><span class="s1">'Colab-Setup: Repository wird geklont ...'</span><span class="p">)</span>
+        <span class="n">get_ipython</span><span class="p">()</span><span class="o">.</span><span class="n">system</span><span class="p">(</span><span class="s1">'git clone https://github.com/gjohnen1/Wassermengenwirtschaft_und_Klimawandel.git '</span> <span class="o">+</span> <span class="n">REPO_DIR</span><span class="p">)</span>
+    <span class="c1"># Ins Notebook-Verzeichnis wechseln, damit "../../Projekt_Daten"</span>
     <span class="c1"># aufgeht (das ist im Folgenden Teil der Lehrerzählung).</span>
-    <span class="n">get_ipython</span><span class="p">()</span><span class="o">.</span><span class="n">run_line_magic</span><span class="p">(</span><span class="s1">&#39;cd&#39;</span><span class="p">,</span> <span class="n">NB_DIR</span><span class="p">)</span>
+    <span class="n">get_ipython</span><span class="p">()</span><span class="o">.</span><span class="n">run_line_magic</span><span class="p">(</span><span class="s1">'cd'</span><span class="p">,</span> <span class="n">NB_DIR</span><span class="p">)</span>
 
     <span class="c1"># Die Einführung braucht nur pandas/numpy/matplotlib — beide schon in</span>
     <span class="c1"># Colab installiert. Kein pip-Install nötig.</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Colab-Setup fertig. cwd:&#39;</span><span class="p">,</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">())</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'Colab-Setup fertig. cwd:'</span><span class="p">,</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">())</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;Nicht in Colab erkannt — lokaler Modus wird genutzt.&#39;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s1">'Nicht in Colab erkannt — lokaler Modus wird genutzt.'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -620,7 +658,7 @@ document.write(`
 </section>
 <section id="die-rolle-von-ki-in-diesem-kurs">
 <h2>Die Rolle von KI in diesem Kurs<a class="headerlink" href="#die-rolle-von-ki-in-diesem-kurs" title="Link to this heading">#</a></h2>
-<p>Ihr werdet in diesem Kurs mit <strong>GitHub Copilot</strong> (über den kostenlosen <a class="reference external" href="https://github.com/education/students">GitHub Student Developer Pack</a> — aktiviert Euren Account vor dem nächsten Termin) und ergänzend mit einem <strong>Chat-LLM</strong> (Claude, ChatGPT, Gemini) arbeiten. Wir sehen diese Werkzeuge als normale Teile des Werkzeugkastens — vergleichbar mit dem Taschenrechner im Hydraulikpraktikum.</p>
+<p>Ihr werdet in diesem Kurs mit <strong>GitHub Copilot</strong> (für verifizierte Studierende kostenlos über <a class="reference external" href="https://github.com/education/students">GitHub Education</a> — aktiviert Euren Account vor dem nächsten Termin) und ergänzend mit einem <strong>Chat-LLM</strong> (Claude, ChatGPT, Gemini) arbeiten. Wir sehen diese Werkzeuge als normale Teile des Werkzeugkastens — vergleichbar mit dem Taschenrechner im Hydraulikpraktikum.</p>
 <p><strong>Was KI für Euch gut kann:</strong></p>
 <ul class="simple">
 <li><p>Boilerplate-Code vorschlagen (Imports, Matplotlib-Grundgerüste, Schleifen).</p></li>
@@ -675,21 +713,21 @@ document.write(`
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Vier Variablen mit den vier Grundtypen</span>
 <span class="n">anzahl_pegel</span> <span class="o">=</span> <span class="mi">7</span>                          <span class="c1"># int</span>
 <span class="n">mittlerer_abfluss_m3s</span> <span class="o">=</span> <span class="mf">12.4</span>              <span class="c1"># float</span>
-<span class="n">pegelname</span> <span class="o">=</span> <span class="s2">&quot;Rinderbach&quot;</span>                <span class="c1"># str</span>
+<span class="n">pegelname</span> <span class="o">=</span> <span class="s2">"Rinderbach"</span>                <span class="c1"># str</span>
 <span class="n">ist_hochwasser</span> <span class="o">=</span> <span class="kc">False</span>                    <span class="c1"># bool</span>
 
-<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">wert</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">&quot;anzahl_pegel&quot;</span><span class="p">,</span> <span class="n">anzahl_pegel</span><span class="p">),</span>
-                   <span class="p">(</span><span class="s2">&quot;mittlerer_abfluss_m3s&quot;</span><span class="p">,</span> <span class="n">mittlerer_abfluss_m3s</span><span class="p">),</span>
-                   <span class="p">(</span><span class="s2">&quot;pegelname&quot;</span><span class="p">,</span> <span class="n">pegelname</span><span class="p">),</span>
-                   <span class="p">(</span><span class="s2">&quot;ist_hochwasser&quot;</span><span class="p">,</span> <span class="n">ist_hochwasser</span><span class="p">)]:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">name</span><span class="si">:</span><span class="s2">25s</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">wert</span><span class="si">!r:</span><span class="s2">15s</span><span class="si">}</span><span class="s2">  → </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">wert</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">wert</span> <span class="ow">in</span> <span class="p">[(</span><span class="s2">"anzahl_pegel"</span><span class="p">,</span> <span class="n">anzahl_pegel</span><span class="p">),</span>
+                   <span class="p">(</span><span class="s2">"mittlerer_abfluss_m3s"</span><span class="p">,</span> <span class="n">mittlerer_abfluss_m3s</span><span class="p">),</span>
+                   <span class="p">(</span><span class="s2">"pegelname"</span><span class="p">,</span> <span class="n">pegelname</span><span class="p">),</span>
+                   <span class="p">(</span><span class="s2">"ist_hochwasser"</span><span class="p">,</span> <span class="n">ist_hochwasser</span><span class="p">)]:</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">name</span><span class="si">:</span><span class="s2">25s</span><span class="si">}</span><span class="s2"> = </span><span class="si">{</span><span class="n">wert</span><span class="si">!r:</span><span class="s2">15s</span><span class="si">}</span><span class="s2">  → </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">wert</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>anzahl_pegel              = 7                → int
 mittlerer_abfluss_m3s     = 12.4             → float
-pegelname                 = &#39;Rinderbach&#39;     → str
+pegelname                 = 'Rinderbach'     → str
 ist_hochwasser            = False            → bool
 </pre></div>
 </div>
@@ -707,18 +745,18 @@ ist_hochwasser            = False            → bool
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Beispiel: Wasserstand als String aus einer CSV — in float umwandeln</span>
-<span class="n">wasserstand_str</span> <span class="o">=</span> <span class="s2">&quot;1.47&quot;</span>
+<span class="n">wasserstand_str</span> <span class="o">=</span> <span class="s2">"1.47"</span>
 <span class="n">wasserstand_float</span> <span class="o">=</span> <span class="nb">float</span><span class="p">(</span><span class="n">wasserstand_str</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="si">{</span><span class="n">wasserstand_str</span><span class="si">!r:</span><span class="s2">10s</span><span class="si">}</span><span class="s2"> (Typ </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">wasserstand_str</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">) &quot;</span>
-      <span class="sa">f</span><span class="s2">&quot;→ </span><span class="si">{</span><span class="n">wasserstand_float</span><span class="si">}</span><span class="s2"> (Typ </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">wasserstand_float</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">)&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">wasserstand_str</span><span class="si">!r:</span><span class="s2">10s</span><span class="si">}</span><span class="s2"> (Typ </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">wasserstand_str</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">) "</span>
+      <span class="sa">f</span><span class="s2">"→ </span><span class="si">{</span><span class="n">wasserstand_float</span><span class="si">}</span><span class="s2"> (Typ </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">wasserstand_float</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
 
 <span class="c1"># int() schneidet ab, rundet nicht:</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;int(1.7) = </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="mf">1.7</span><span class="p">)</span><span class="si">}</span><span class="s2">     &lt;-- NICHT 2!&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"int(1.7) = </span><span class="si">{</span><span class="nb">int</span><span class="p">(</span><span class="mf">1.7</span><span class="p">)</span><span class="si">}</span><span class="s2">     &lt;-- NICHT 2!"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&#39;1.47&#39;     (Typ str) → 1.47 (Typ float)
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>'1.47'     (Typ str) → 1.47 (Typ float)
 int(1.7) = 1     &lt;-- NICHT 2!
 </pre></div>
 </div>
@@ -732,7 +770,7 @@ int(1.7) = 1     &lt;-- NICHT 2!
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">abfluss_aus_wasserstand</span><span class="p">(</span><span class="n">stage_m</span><span class="p">,</span> <span class="n">a</span><span class="o">=</span><span class="mf">2.5</span><span class="p">,</span> <span class="n">b</span><span class="o">=</span><span class="mf">1.6</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">&#39;&#39;&#39;</span>
+<span class="w">    </span><span class="sd">'''</span>
 <span class="sd">    Potenzgesetz-Pegelschlüssel: Q = a * (stage)^b</span>
 
 <span class="sd">    Parameter:</span>
@@ -741,22 +779,42 @@ int(1.7) = 1     &lt;-- NICHT 2!
 
 <span class="sd">    Rückgabe:</span>
 <span class="sd">        float: Abfluss in m³/s.</span>
-<span class="sd">    &#39;&#39;&#39;</span>
+<span class="sd">    '''</span>
     <span class="k">return</span> <span class="n">a</span> <span class="o">*</span> <span class="n">stage_m</span> <span class="o">**</span> <span class="n">b</span>
 
 <span class="c1"># Aufruf</span>
 <span class="n">q</span> <span class="o">=</span> <span class="n">abfluss_aus_wasserstand</span><span class="p">(</span><span class="mf">1.4</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Bei stage = 1.4 m → Q ≈ </span><span class="si">{</span><span class="n">q</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m³/s&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Bei stage = 1.4 m → Q ≈ </span><span class="si">{</span><span class="n">q</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m³/s"</span><span class="p">)</span>
 
 <span class="c1"># Mit benannten Argumenten — genauso gültig, aber lesbarer:</span>
 <span class="n">q2</span> <span class="o">=</span> <span class="n">abfluss_aus_wasserstand</span><span class="p">(</span><span class="n">stage_m</span><span class="o">=</span><span class="mf">1.4</span><span class="p">,</span> <span class="n">a</span><span class="o">=</span><span class="mf">3.0</span><span class="p">,</span> <span class="n">b</span><span class="o">=</span><span class="mf">1.5</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Mit anderen Parametern → Q ≈ </span><span class="si">{</span><span class="n">q2</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m³/s&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Mit anderen Parametern → Q ≈ </span><span class="si">{</span><span class="n">q2</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m³/s"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Bei stage = 1.4 m → Q ≈ 4.28 m³/s
 Mit anderen Parametern → Q ≈ 4.97 m³/s
+</pre></div>
+</div>
+</div>
+</div>
+</section>
+<section id="exkurs-interaktive-eingaben-und-formatierte-strings-f-strings">
+<h2>Exkurs: Interaktive Eingaben und formatierte Strings (f-strings)<a class="headerlink" href="#exkurs-interaktive-eingaben-und-formatierte-strings-f-strings" title="Link to this heading">#</a></h2>
+<p>Bevor wir zu den Kontrollstrukturen kommen, ein kleiner nützlicher Trick: Mit der Funktion <code class="docutils literal notranslate"><span class="pre">input()</span></code> könnt Ihr während der Ausführung Eingaben vom Benutzer abfragen (in VS Code erscheint dafür oben ein Eingabefeld, in JupyterLab und Colab direkt unter der Zelle).</p>
+<p>In Kombination mit <strong>f-strings</strong> (formatierte Strings, erkennbar an dem <code class="docutils literal notranslate"><span class="pre">f</span></code> vor dem String) lassen sich Variablen direkt elegant in einen Text einbauen, indem Ihr sie in geschweifte Klammern <code class="docutils literal notranslate"><span class="pre">{}</span></code> setzt.</p>
+<div class="cell tag_skip-execution docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Interaktive Abfrage: Führt die Zelle aus und gebt Euren Namen in das erscheinende Feld ein!</span>
+<span class="n">benutzername</span> <span class="o">=</span> <span class="nb">input</span><span class="p">(</span><span class="s2">"Wie lautet Dein Name? "</span><span class="p">)</span>
+
+<span class="c1"># f-strings: Variablen direkt in einen String integrieren</span>
+<span class="n">begruessung</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"Hallo </span><span class="si">{</span><span class="n">benutzername</span><span class="si">}</span><span class="s2">! Willkommen im Modul."</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">begruessung</span><span class="p">)</span>
+
+<span class="c1"># Auch Berechnungen lassen sich direkt im Text ausgeben:</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Hier ein nützlicher Fakt: Die Wurzel von 9 ist </span><span class="si">{</span><span class="mi">9</span><span class="o">**</span><span class="mf">0.5</span><span class="si">}</span><span class="s2">, und der String ist super-toll!"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -771,10 +829,10 @@ Mit anderen Parametern → Q ≈ 4.97 m³/s
 <span class="n">warnschwelle_m3s</span> <span class="o">=</span> <span class="mf">150.0</span>
 
 <span class="k">if</span> <span class="n">abfluss_m3s</span> <span class="o">&gt;</span> <span class="n">warnschwelle_m3s</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;WARNUNG: Abfluss </span><span class="si">{</span><span class="n">abfluss_m3s</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> m³/s &quot;</span>
-          <span class="sa">f</span><span class="s2">&quot;über Schwelle (</span><span class="si">{</span><span class="n">warnschwelle_m3s</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> m³/s).&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"WARNUNG: Abfluss </span><span class="si">{</span><span class="n">abfluss_m3s</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> m³/s "</span>
+          <span class="sa">f</span><span class="s2">"über Schwelle (</span><span class="si">{</span><span class="n">warnschwelle_m3s</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> m³/s)."</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;OK: Abfluss </span><span class="si">{</span><span class="n">abfluss_m3s</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> m³/s unter Schwelle.&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"OK: Abfluss </span><span class="si">{</span><span class="n">abfluss_m3s</span><span class="si">:</span><span class="s2">.0f</span><span class="si">}</span><span class="s2"> m³/s unter Schwelle."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -798,15 +856,15 @@ Mit anderen Parametern → Q ≈ 4.97 m³/s
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Eine Liste aus Tages-Wasserständen [m]</span>
 <span class="n">wasserstaende_m</span> <span class="o">=</span> <span class="p">[</span><span class="mf">1.12</span><span class="p">,</span> <span class="mf">1.18</span><span class="p">,</span> <span class="mf">1.23</span><span class="p">,</span> <span class="mf">1.31</span><span class="p">,</span> <span class="mf">1.47</span><span class="p">,</span> <span class="mf">1.55</span><span class="p">,</span> <span class="mf">1.48</span><span class="p">]</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Anzahl Messungen: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">wasserstaende_m</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Erster Wert:      </span><span class="si">{</span><span class="n">wasserstaende_m</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Letzter Wert:     </span><span class="si">{</span><span class="n">wasserstaende_m</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Anzahl Messungen: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">wasserstaende_m</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Erster Wert:      </span><span class="si">{</span><span class="n">wasserstaende_m</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Letzter Wert:     </span><span class="si">{</span><span class="n">wasserstaende_m</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="c1"># for-Schleife: Abfluss aus jedem Wasserstand schätzen</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Berechnete Abflüsse:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Berechnete Abflüsse:"</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">i</span><span class="p">,</span> <span class="n">stage</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">wasserstaende_m</span><span class="p">):</span>
     <span class="n">q</span> <span class="o">=</span> <span class="n">abfluss_aus_wasserstand</span><span class="p">(</span><span class="n">stage</span><span class="p">)</span>      <span class="c1"># Funktion von oben wiederverwendet</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  Tag </span><span class="si">{</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="si">}</span><span class="s2">: stage = </span><span class="si">{</span><span class="n">stage</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m  →  Q ≈ </span><span class="si">{</span><span class="n">q</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m³/s&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Tag </span><span class="si">{</span><span class="n">i</span><span class="o">+</span><span class="mi">1</span><span class="si">}</span><span class="s2">: stage = </span><span class="si">{</span><span class="n">stage</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m  →  Q ≈ </span><span class="si">{</span><span class="n">q</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m³/s"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -831,26 +889,26 @@ Berechnete Abflüsse:
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Dictionary: Pegel → Einzugsgebietsgröße [km²]</span>
 <span class="n">pegel</span> <span class="o">=</span> <span class="p">{</span>
-    <span class="s2">&quot;Rinderbach&quot;</span><span class="p">:</span>     <span class="mf">14.4</span><span class="p">,</span>
-    <span class="s2">&quot;Ruhr&quot;</span><span class="p">:</span>         <span class="mf">4485.0</span><span class="p">,</span>
-    <span class="s2">&quot;Rhein&quot;</span><span class="p">:</span>      <span class="mf">185000.0</span><span class="p">,</span>
+    <span class="s2">"Rinderbach"</span><span class="p">:</span>     <span class="mf">20.2</span><span class="p">,</span>
+    <span class="s2">"Ruhr"</span><span class="p">:</span>         <span class="mf">4485.0</span><span class="p">,</span>
+    <span class="s2">"Rhein"</span><span class="p">:</span>      <span class="mf">185000.0</span><span class="p">,</span>
 <span class="p">}</span>
 
 <span class="c1"># Zugriff per Schlüssel</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Einzugsgebiet Rinderbach: </span><span class="si">{</span><span class="n">pegel</span><span class="p">[</span><span class="s1">&#39;Rinderbach&#39;</span><span class="p">]</span><span class="si">}</span><span class="s2"> km²&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Einzugsgebiet Rinderbach: </span><span class="si">{</span><span class="n">pegel</span><span class="p">[</span><span class="s1">'Rinderbach'</span><span class="p">]</span><span class="si">}</span><span class="s2"> km²"</span><span class="p">)</span>
 
 <span class="c1"># Über alle Einträge iterieren</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Alle Pegel:&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Alle Pegel:"</span><span class="p">)</span>
 <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">flaeche_km2</span> <span class="ow">in</span> <span class="n">pegel</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">name</span><span class="si">:</span><span class="s2">15s</span><span class="si">}</span><span class="s2"> → </span><span class="si">{</span><span class="n">flaeche_km2</span><span class="si">:</span><span class="s2">&gt;10.1f</span><span class="si">}</span><span class="s2"> km²&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">name</span><span class="si">:</span><span class="s2">15s</span><span class="si">}</span><span class="s2"> → </span><span class="si">{</span><span class="n">flaeche_km2</span><span class="si">:</span><span class="s2">&gt;10.1f</span><span class="si">}</span><span class="s2"> km²"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Einzugsgebiet Rinderbach: 14.4 km²
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Einzugsgebiet Rinderbach: 20.2 km²
 
 Alle Pegel:
-  Rinderbach      →       14.4 km²
+  Rinderbach      →       20.2 km²
   Ruhr            →     4485.0 km²
   Rhein           →   185000.0 km²
 </pre></div>
@@ -934,16 +992,10 @@ Alle Pegel:
 <section id="das-aktuelle-arbeitsverzeichnis">
 <h3>Das aktuelle Arbeitsverzeichnis<a class="headerlink" href="#das-aktuelle-arbeitsverzeichnis" title="Link to this heading">#</a></h3>
 <p>Mit <code class="docutils literal notranslate"><span class="pre">os.getcwd()</span></code> (cwd = <em>current working directory</em>) lässt sich das aktuelle Arbeitsverzeichnis auslesen:</p>
-<div class="cell docutils container">
+<div class="cell tag_remove-output docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">working_directory</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">getcwd</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Aktuelles Arbeitsverzeichnis:</span><span class="se">\n</span><span class="si">{</span><span class="n">working_directory</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-<div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Aktuelles Arbeitsverzeichnis:
-C:\Users\grego\OneDrive - Universitaet Duisburg-Essen\GitHub\repos\Wassermengenwirtschaft_und_Klimawandel\Inhalt\Notebooks\Einleitung
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Aktuelles Arbeitsverzeichnis:</span><span class="se">\n</span><span class="si">{</span><span class="n">working_directory</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -959,7 +1011,7 @@ C:\Users\grego\OneDrive - Universitaet Duisburg-Essen\GitHub\repos\Wassermengenw
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;.gitignore&#39;, &#39;.ipynb_checkpoints&#39;, &#39;Einfuehrung_Datenimport.ipynb&#39;, &#39;img&#39;]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['Einfuehrung_Datenimport.ipynb', 'img', '.gitignore']
 </pre></div>
 </div>
 </div>
@@ -973,14 +1025,14 @@ C:\Users\grego\OneDrive - Universitaet Duisburg-Essen\GitHub\repos\Wassermengenw
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Dieser Versuch wird fehlschlagen, da die Datei nicht im aktuellen Verzeichnis liegt.</span>
 <span class="k">try</span><span class="p">:</span>
-    <span class="n">data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">&#39;Pegel_Beispiel_stage_data.csv&#39;</span><span class="p">)</span>
+    <span class="n">data</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s1">'Pegel_Beispiel_stage_data.csv'</span><span class="p">)</span>
 <span class="k">except</span> <span class="ne">FileNotFoundError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Fehler aufgetreten (erwartet): </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Fehler aufgetreten (erwartet): </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Fehler aufgetreten (erwartet): [Errno 2] No such file or directory: &#39;Pegel_Beispiel_stage_data.csv&#39;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Fehler aufgetreten (erwartet): [Errno 2] No such file or directory: 'Pegel_Beispiel_stage_data.csv'
 </pre></div>
 </div>
 </div>
@@ -1001,39 +1053,33 @@ Nachteil: <strong>funktioniert nur auf genau diesem Computer</strong> — versch
 <p>Wir sind in <code class="docutils literal notranslate"><span class="pre">Inhalt/Notebooks/Einleitung/</span></code>, die Daten in <code class="docutils literal notranslate"><span class="pre">Inhalt/Projekt_Daten/</span></code>. Also: zweimal nach oben (<code class="docutils literal notranslate"><span class="pre">../../</span></code>) und dann in <code class="docutils literal notranslate"><span class="pre">Projekt_Daten/</span></code>.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Eine Ebene höher: Ordner &#39;Notebooks/&#39;</span>
-<span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="s1">&#39;../&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Eine Ebene höher: Ordner 'Notebooks/'</span>
+<span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="s1">'../'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;.ipynb_checkpoints&#39;,
- &#39;Einleitung&#39;,
- &#39;Hausarbeit&#39;,
- &#39;RTC_BlueRiver&#39;,
- &#39;Uebung_1&#39;,
- &#39;Uebung_2&#39;]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['Uebung_1', 'Uebung_2', 'Hausarbeit', 'RTC_BlueRiver', 'Einleitung']
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Zwei Ebenen höher: Ordner &#39;Inhalt/&#39; — hier liegt &#39;Projekt_Daten&#39;</span>
-<span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="s1">&#39;../../&#39;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Zwei Ebenen höher: Ordner 'Inhalt/' — hier liegt 'Projekt_Daten'</span>
+<span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="s1">'../../'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;Einleitung.md&#39;,
- &#39;img&#39;,
- &#39;Notebooks&#39;,
- &#39;Notebook_Daten&#39;,
- &#39;Projekt_Daten&#39;,
- &#39;simple_reservoir&#39;,
- &#39;_build&#39;,
- &#39;_config.yml&#39;,
- &#39;_toc.yml&#39;]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['Einleitung.md',
+ 'img',
+ '_toc.yml',
+ 'simple_reservoir',
+ 'Notebook_Daten',
+ '_config.yml',
+ 'Projekt_Daten',
+ 'Notebooks']
 </pre></div>
 </div>
 </div>
@@ -1041,23 +1087,23 @@ Nachteil: <strong>funktioniert nur auf genau diesem Computer</strong> — versch
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Inhalt des Daten-Ordners</span>
-<span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="s1">&#39;../../Projekt_Daten&#39;</span><span class="p">)</span>
+<span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="s1">'../../Projekt_Daten'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>[&#39;measured_EC_data_A.csv&#39;,
- &#39;measured_EC_data_B.csv&#39;,
- &#39;measured_EC_data_C.csv&#39;,
- &#39;measurement_calibration_A.csv&#39;,
- &#39;measurement_calibration_B.csv&#39;,
- &#39;measurement_calibration_C.csv&#39;,
- &#39;Metadata_A.txt&#39;,
- &#39;Metadata_B.txt&#39;,
- &#39;Metadata_C.txt&#39;,
- &#39;Pegel_Beispiel_stage_data.csv&#39;,
- &#39;Project_QH_table_2021.csv&#39;,
- &#39;regionaler_Abfluss&#39;]
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>['measurement_calibration_A.csv',
+ 'measurement_calibration_B.csv',
+ 'measurement_calibration_C.csv',
+ 'measured_EC_data_A.csv',
+ 'Metadata_B.txt',
+ 'Metadata_C.txt',
+ 'measured_EC_data_B.csv',
+ 'Metadata_A.txt',
+ 'Project_QH_table_2021.csv',
+ 'measured_EC_data_C.csv',
+ 'Pegel_Beispiel_stage_data.csv',
+ 'regionaler_Abfluss']
 </pre></div>
 </div>
 </div>
@@ -1071,20 +1117,20 @@ Nachteil: <strong>funktioniert nur auf genau diesem Computer</strong> — versch
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># ----- Variante A: klassisch mit os.path.join (sehr verbreitet in älterem Code) -----</span>
-<span class="n">data_folder_relative</span> <span class="o">=</span> <span class="s1">&#39;../../Projekt_Daten/&#39;</span>
-<span class="n">file_name</span> <span class="o">=</span> <span class="s1">&#39;Pegel_Beispiel_stage_data.csv&#39;</span>
+<span class="n">data_folder_relative</span> <span class="o">=</span> <span class="s1">'../../Projekt_Daten/'</span>
+<span class="n">file_name</span> <span class="o">=</span> <span class="s1">'Pegel_Beispiel_stage_data.csv'</span>
 <span class="n">demo_data_path</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">data_folder_relative</span><span class="p">,</span> <span class="n">file_name</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Variante A (os.path.join):&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">demo_data_path</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Variante A (os.path.join):"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">demo_data_path</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 
 <span class="c1"># ----- Variante B: modern mit pathlib (Python 3.4+) -----</span>
-<span class="n">data_folder</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s1">&#39;../../Projekt_Daten&#39;</span><span class="p">)</span>
-<span class="n">demo_data_path_pl</span> <span class="o">=</span> <span class="n">data_folder</span> <span class="o">/</span> <span class="n">file_name</span>   <span class="c1"># der &#39;/&#39;-Operator baut den Pfad</span>
+<span class="n">data_folder</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="s1">'../../Projekt_Daten'</span><span class="p">)</span>
+<span class="n">demo_data_path_pl</span> <span class="o">=</span> <span class="n">data_folder</span> <span class="o">/</span> <span class="n">file_name</span>   <span class="c1"># der '/'-Operator baut den Pfad</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Variante B (pathlib):&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  </span><span class="si">{</span><span class="n">demo_data_path_pl</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;  existiert? → </span><span class="si">{</span><span class="n">demo_data_path_pl</span><span class="o">.</span><span class="n">exists</span><span class="p">()</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Variante B (pathlib):"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  </span><span class="si">{</span><span class="n">demo_data_path_pl</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  existiert? → </span><span class="si">{</span><span class="n">demo_data_path_pl</span><span class="o">.</span><span class="n">exists</span><span class="p">()</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1093,7 +1139,7 @@ Nachteil: <strong>funktioniert nur auf genau diesem Computer</strong> — versch
   ../../Projekt_Daten/Pegel_Beispiel_stage_data.csv
 
 Variante B (pathlib):
-  ..\..\Projekt_Daten\Pegel_Beispiel_stage_data.csv
+  ../../Projekt_Daten/Pegel_Beispiel_stage_data.csv
   existiert? → True
 </pre></div>
 </div>
@@ -1109,9 +1155,9 @@ Variante B (pathlib):
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">try</span><span class="p">:</span>
     <span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">demo_data_path</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Datei erfolgreich eingelesen!&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Datei erfolgreich eingelesen!"</span><span class="p">)</span>
 <span class="k">except</span> <span class="ne">FileNotFoundError</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Fehler: Datei nicht unter dem angegebenen Pfad gefunden. Bitte Pfad prüfen!&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Fehler: Datei nicht unter dem angegebenen Pfad gefunden. Bitte Pfad prüfen!"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1157,15 +1203,15 @@ Variante B (pathlib):
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Erste 5 Zeilen</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;--- head() ---&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"--- head() ---"</span><span class="p">)</span>
 <span class="n">display</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
 
 <span class="c1"># Form</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">--- shape ---&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- shape ---"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>
 
 <span class="c1"># Zusammenfassung</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">--- info ---&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">--- info ---"</span><span class="p">)</span>
 <span class="n">df</span><span class="o">.</span><span class="n">info</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -1258,34 +1304,34 @@ Variante B (pathlib):
 (677, 7)
 
 --- info ---
-&lt;class &#39;pandas.core.frame.DataFrame&#39;&gt;
+&lt;class 'pandas.DataFrame'&gt;
 RangeIndex: 677 entries, 0 to 676
 Data columns (total 7 columns):
- #   Column  Non-Null Count  Dtype 
----  ------  --------------  ----- 
- 0   ID      677 non-null    object
- 1   PARAM   677 non-null    int64 
- 2   Date    677 non-null    object
- 3   year    677 non-null    int64 
- 4   month   677 non-null    int64 
- 5   day     677 non-null    int64 
- 6   Value   677 non-null    object
-dtypes: int64(4), object(3)
-memory usage: 37.1+ KB
+ #   Column  Non-Null Count  Dtype
+---  ------  --------------  -----
+ 0   ID      677 non-null    str  
+ 1   PARAM   677 non-null    int64
+ 2   Date    677 non-null    str  
+ 3   year    677 non-null    int64
+ 4   month   677 non-null    int64
+ 5   day     677 non-null    int64
+ 6   Value   677 non-null    str  
+dtypes: int64(4), str(3)
+memory usage: 37.2 KB
 </pre></div>
 </div>
 </div>
 </div>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Deskriptive Statistiken — mit include=&#39;all&#39; auch für nicht-numerische Spalten</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;--- describe(include=&#39;all&#39;) ---&quot;</span><span class="p">)</span>
-<span class="n">display</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">describe</span><span class="p">(</span><span class="n">include</span><span class="o">=</span><span class="s1">&#39;all&#39;</span><span class="p">))</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Deskriptive Statistiken — mit include='all' auch für nicht-numerische Spalten</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"--- describe(include='all') ---"</span><span class="p">)</span>
+<span class="n">display</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">describe</span><span class="p">(</span><span class="n">include</span><span class="o">=</span><span class="s1">'all'</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>--- describe(include=&#39;all&#39;) ---
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>--- describe(include='all') ---
 </pre></div>
 </div>
 <div class="output text_html"><div>
@@ -1435,19 +1481,19 @@ memory usage: 37.1+ KB
 <h3>Der Fehler, der zeigt, warum Typen wichtig sind<a class="headerlink" href="#der-fehler-der-zeigt-warum-typen-wichtig-sind" title="Link to this heading">#</a></h3>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Versuch, den Mittelwert der &#39;Value&#39;-Spalte zu berechnen — schlägt fehl</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Versuch, den Mittelwert der 'Value'-Spalte zu berechnen — schlägt fehl</span>
 <span class="k">try</span><span class="p">:</span>
-    <span class="n">mean_value</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;Value&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Mittelwert: </span><span class="si">{</span><span class="n">mean_value</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="n">mean_value</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">'Value'</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Mittelwert: </span><span class="si">{</span><span class="n">mean_value</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="k">except</span> <span class="ne">TypeError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Fehler beim Berechnen des Mittelwerts (erwartet): </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;→ Grund: Die Spalte &#39;Value&#39; hat keinen numerischen Datentyp.&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Fehler beim Berechnen des Mittelwerts (erwartet): </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"→ Grund: Die Spalte 'Value' hat keinen numerischen Datentyp."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Fehler beim Berechnen des Mittelwerts (erwartet): Could not convert string &#39; 0.830.876 1.160.8670.7110.6320.6960.8070.7140.6850.6740.6520.6490.6210.6080.5790.6260.676 1.35 1.190.8830.7860.7980.7430.838 1.89 2.74  1.8 1.18 1.08 1.56 1.35 2.81 2.39 2.85 1.76 1.31 1.090.949 0.830.7420.6710.6210.5740.586 1.56  2.8 1.45 1.190.9930.8550.7630.6950.6420.5920.5620.5190.4850.882 0.83 2.26 1.73 1.59 1.25 1.09  1.1 1.01  1.5 2.79 2.49 1.68 1.47 1.56 1.46 2.26 1.51 1.25 1.080.9570.8690.8030.765 0.89 1.45 1.19 1.070.9160.538 0.370.735 1.44 1.150.6390.4920.5260.4850.4580.4910.5120.4780.4470.423 0.320.4070.482 1.37 1.43 1.05 0.82 2.01 2.09 1.67 1.29 1.050.876 0.770.6910.6280.5880.5690.594 1.13 1.96 1.54  1.20.9730.8170.7490.8060.6090.6310.4940.4210.4210.4580.6840.6890.4730.4330.1490.1870.508 1.37 1.97 2.31 2.62 1.85 1.39 1.140.9720.848 0.750.6950.6790.6890.7210.7170.7730.7070.4020.4030.4690.5140.5650.6610.6340.6840.6590.589 0.540.5150.6280.721 0.820.9610.6880.5930.5140.4410.4030.3710.3530.3240.2930.3850.3390.265 0.270.2530.2860.2890.2710.2710.2550.2410.2340.2790.5430.6110.6330.799 1.26  1.2  1.20.8580.6710.5780.5120.4950.5270.5070.4720.4870.5060.5030.5320.6040.741 1.31 1.26 1.040.8830.7810.7170.6750.6040.5430.5220.5460.8970.7620.6680.6550.6130.5830.5480.5080.4780.4440.4220.4120.4290.493 0.630.731 0.840.8820.7850.7360.7280.854 1.01 1.02 1.11 1.22 1.27 1.25 1.17  1.3    2 2.07 1.61 1.79 2.38 2.18 1.91 1.69 1.66 1.94 2.19 2.05 1.98 1.85 1.83 2.03 1.79 1.59  1.6 1.94 1.95 2.09 2.04 1.97 2.02  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN 2.13 2.09    2 1.98 2.04 1.85 1.69 1.88  1.9 2.23 1.89 1.69 1.67 1.77 1.88 1.88 1.77 1.74 1.67 1.56 1.49 1.46 1.38 1.28  1.2 1.15 1.15 1.18 1.16 1.23 1.34  1.8 1.86 1.42  1.4 1.34 1.25 1.27 1.31 1.22 1.25 1.080.9560.8460.8340.8420.8610.8580.8870.9480.977 1.02 0.99 0.920.8370.8490.9970.908 1.190.9660.754 0.66 1.65 2.71 1.66 1.73 2.46 3.09 2.03 1.41 1.12 0.940.838 1.43 1.36 1.110.9590.9180.849 1.01 1.14 3.07 2.66  1.9 1.43 1.180.9820.8380.742  0.7 1.09  1.3 1.43  1.4 1.070.8780.7740.7120.7030.7690.923 1.070.8510.7550.7210.6680.6210.5730.536 0.520.5240.9040.9530.8660.7530.6870.6180.5930.6010.5570.4910.4630.4660.928 1.240.798 0.660.626 3.35  2.1 1.45 1.18 1.030.9060.8190.745 0.69 0.650.6150.5740.545 0.530.5090.469 0.46 0.450.4360.4260.4430.5790.5470.5210.4880.4530.4440.4740.5290.5860.573 1.19  1.6 1.180.9560.7920.7390.933 2.08 2.13  1.4 1.110.953 1.17 1.150.9740.8470.7590.7060.6530.6120.5730.4990.524 0.510.6890.6390.5810.5750.7040.6480.5590.5060.6620.8550.8550.8410.7270.6780.7030.688 0.650.6280.6110.6220.6860.8640.8470.7720.7070.6490.5980.5620.624 0.580.5210.5010.5550.5450.5160.504 0.470.4030.3830.3730.3420.3310.3410.452  0.70.6050.4920.4450.4650.5870.6740.6360.5680.4840.6640.7590.6210.5320.4750.4280.3970.3770.3640.3460.3540.4160.4610.6360.9930.9010.7710.6630.6090.6230.6680.6280.5850.553 0.550.6340.924 1.24 1.28 1.26 1.22 1.17 1.18 1.24 1.15  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN  NaN 1.94  1.8 1.89  2.5 2.61 2.17 1.89 1.86 1.82 1.75 1.87 1.67  1.6 1.76 2.07 2.24 2.13 1.87 2.24 2.95 2.63 2.16 2.01 2.24 2.43 2.56 2.39 2.06 2.04 1.95    2 2.38 2.71 3.02&#39; to numeric
-→ Grund: Die Spalte &#39;Value&#39; hat keinen numerischen Datentyp.
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Fehler beim Berechnen des Mittelwerts (erwartet): Cannot perform reduction 'mean' with string dtype
+→ Grund: Die Spalte 'Value' hat keinen numerischen Datentyp.
 </pre></div>
 </div>
 </div>
@@ -1463,7 +1509,7 @@ memory usage: 37.1+ KB
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index([&#39;ID&#39;, &#39;PARAM&#39;, &#39;Date&#39;, &#39;year&#39;, &#39;month&#39;, &#39;day&#39;, &#39;Value&#39;], dtype=&#39;object&#39;)
+<div class="output text_plain highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Index(['ID', 'PARAM', 'Date', 'year', 'month', 'day', 'Value'], dtype='str')
 </pre></div>
 </div>
 </div>
@@ -1473,7 +1519,7 @@ memory usage: 37.1+ KB
 </div></blockquote>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="s1">&#39;Value&#39;</span> <span class="o">==</span> <span class="s1">&#39; Value&#39;</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="s1">'Value'</span> <span class="o">==</span> <span class="s1">' Value'</span>
 </pre></div>
 </div>
 </div>
@@ -1486,14 +1532,14 @@ memory usage: 37.1+ KB
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Erster Wert der Spalte — mit dessen Typ</span>
-<span class="n">first_value</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;Value&#39;</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Erster Wert:  </span><span class="si">{</span><span class="n">first_value</span><span class="si">!r}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Datentyp:     </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">first_value</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="n">first_value</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">'Value'</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Erster Wert:  </span><span class="si">{</span><span class="n">first_value</span><span class="si">!r}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Datentyp:     </span><span class="si">{</span><span class="nb">type</span><span class="p">(</span><span class="n">first_value</span><span class="p">)</span><span class="o">.</span><span class="vm">__name__</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Erster Wert:  &#39; 0.83&#39;
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Erster Wert:  ' 0.83'
 Datentyp:     str
 </pre></div>
 </div>
@@ -1512,20 +1558,20 @@ Datentyp:     str
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="k">try</span><span class="p">:</span>
-    <span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;Value&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Konvertierung zu float erfolgreich.&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Datentyp der neuen Spalte &#39;stage_m&#39;: </span><span class="si">{</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Erste Werte:&quot;</span><span class="p">)</span>
-    <span class="n">display</span><span class="p">(</span><span class="n">df</span><span class="p">[[</span><span class="s1">&#39;Value&#39;</span><span class="p">,</span> <span class="s1">&#39;stage_m&#39;</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
+    <span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">'Value'</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"Konvertierung zu float erfolgreich."</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Datentyp der neuen Spalte 'stage_m': </span><span class="si">{</span><span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">]</span><span class="o">.</span><span class="n">dtype</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Erste Werte:"</span><span class="p">)</span>
+    <span class="n">display</span><span class="p">(</span><span class="n">df</span><span class="p">[[</span><span class="s1">'Value'</span><span class="p">,</span> <span class="s1">'stage_m'</span><span class="p">]]</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
 <span class="k">except</span> <span class="ne">ValueError</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Fehler (ValueError): </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;→ pd.to_numeric(df[&#39;Value&#39;], errors=&#39;coerce&#39;) wäre eine robuste Alternative.&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Fehler (ValueError): </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"→ pd.to_numeric(df['Value'], errors='coerce') wäre eine robuste Alternative."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Konvertierung zu float erfolgreich.
-Datentyp der neuen Spalte &#39;stage_m&#39;: float64
+Datentyp der neuen Spalte 'stage_m': float64
 
 Erste Werte:
 </pre></div>
@@ -1585,8 +1631,8 @@ Erste Werte:
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Jetzt können wir den mittleren Wasserstand berechnen:</span>
-<span class="n">mean_stage</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Mittlerer Wasserstand: </span><span class="si">{</span><span class="n">mean_stage</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m&quot;</span><span class="p">)</span>
+<span class="n">mean_stage</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Mittlerer Wasserstand: </span><span class="si">{</span><span class="n">mean_stage</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2"> m"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -1602,7 +1648,7 @@ Erste Werte:
 <p>Die Konvertierung ging glatt — aber das heißt nicht, dass die Daten lückenlos sind. <code class="docutils literal notranslate"><span class="pre">isnull().sum()</span></code> zählt die Anzahl fehlender Werte pro Spalte:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Anzahl fehlender Werte pro Spalte:&quot;</span><span class="p">)</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="s2">"Anzahl fehlender Werte pro Spalte:"</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
 </pre></div>
 </div>
@@ -1628,16 +1674,16 @@ dtype: int64
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Date-Spalte in Datetime-Objekte umwandeln und als Index setzen</span>
 <span class="k">try</span><span class="p">:</span>
-    <span class="n">df</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;Date&#39;</span><span class="p">])</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;&#39;Date&#39;-Spalte erfolgreich als DatetimeIndex gesetzt.&quot;</span><span class="p">)</span>
+    <span class="n">df</span><span class="o">.</span><span class="n">index</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">to_datetime</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">'Date'</span><span class="p">])</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"'Date'-Spalte erfolgreich als DatetimeIndex gesetzt."</span><span class="p">)</span>
     <span class="n">display</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">head</span><span class="p">(</span><span class="mi">3</span><span class="p">))</span>
 <span class="k">except</span> <span class="ne">Exception</span> <span class="k">as</span> <span class="n">e</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Fehler beim Setzen des DatetimeIndex: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Fehler beim Setzen des DatetimeIndex: </span><span class="si">{</span><span class="n">e</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
-<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>&#39;Date&#39;-Spalte erfolgreich als DatetimeIndex gesetzt.
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>'Date'-Spalte erfolgreich als DatetimeIndex gesetzt.
 </pre></div>
 </div>
 <div class="output text_html"><div>
@@ -1722,14 +1768,14 @@ dtype: int64
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Zeitreihe plotten</span>
 <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
 
-<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">],</span> <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Wasserstand [m]&#39;</span><span class="p">,</span>
-        <span class="n">marker</span><span class="o">=</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s1">&#39;-&#39;</span><span class="p">,</span> <span class="n">markersize</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">],</span> <span class="n">label</span><span class="o">=</span><span class="s1">'Wasserstand [m]'</span><span class="p">,</span>
+        <span class="n">marker</span><span class="o">=</span><span class="s1">'.'</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s1">'-'</span><span class="p">,</span> <span class="n">markersize</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.7</span><span class="p">)</span>
 
-<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">&#39;Datum&#39;</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s1">&#39;Wasserstand [m]&#39;</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;Zeitreihe Wasserstand Beispielpegel&#39;</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">14</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">'Datum'</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s1">'Wasserstand [m]'</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">'Zeitreihe Wasserstand Beispielpegel'</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">14</span><span class="p">)</span>
 <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s1">&#39;--&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.6</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s1">'--'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.6</span><span class="p">)</span>
 
 <span class="n">fig</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -1737,17 +1783,17 @@ dtype: int64
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../_images/b8b75cb511df3e5026f5a2da2c3cc3728a608641c4b46d166d60cb40d56ff989.png" src="../../_images/b8b75cb511df3e5026f5a2da2c3cc3728a608641c4b46d166d60cb40d56ff989.png" />
+<img alt="Zeitreihe des Wasserstands am Beispielpegel mit sichtbaren Lücken" src="../../_images/824893849fb2b08e07c10104ad1f63e1efdddb5c1783917c5a02798bb9ad6abe.png" />
 </div>
 </div>
 <p>Im Plot sind <strong>Lücken</strong> erkennbar, die zu den <code class="docutils literal notranslate"><span class="pre">NaN</span></code>-Werten passen. Wir zählen sie gezielt:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
-<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">gaps</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()]</span>
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">gaps</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()]</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Anzahl Zeilen mit fehlenden Wasserstandsdaten: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">gaps</span><span class="p">)</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Anzahl Zeilen mit fehlenden Wasserstandsdaten: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">gaps</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
 <span class="k">if</span> <span class="ow">not</span> <span class="n">gaps</span><span class="o">.</span><span class="n">empty</span><span class="p">:</span>
-    <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">Erste Zeilen mit Lücken:&quot;</span><span class="p">)</span>
+    <span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Erste Zeilen mit Lücken:"</span><span class="p">)</span>
     <span class="n">display</span><span class="p">(</span><span class="n">gaps</span><span class="o">.</span><span class="n">head</span><span class="p">())</span>
 </pre></div>
 </div>
@@ -1857,17 +1903,36 @@ Erste Zeilen mit Lücken:
 </table>
 </div></div></div>
 </div>
+<div class="cell docutils container">
+<div class="cell_input docutils container">
+<div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Wie lang sind die einzelnen Lücken?</span>
+<span class="n">fehlt</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span>
+<span class="n">nummer</span> <span class="o">=</span> <span class="p">(</span><span class="n">fehlt</span> <span class="o">!=</span> <span class="n">fehlt</span><span class="o">.</span><span class="n">shift</span><span class="p">())</span><span class="o">.</span><span class="n">cumsum</span><span class="p">()[</span><span class="n">fehlt</span><span class="p">]</span>   <span class="c1"># jede zusammenhängende Lücke bekommt eine Nummer</span>
+
+<span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">luecke</span> <span class="ow">in</span> <span class="n">nummer</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="n">nummer</span><span class="p">):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Lücke vom </span><span class="si">{</span><span class="n">luecke</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="si">:</span><span class="s2">%d.%m.%Y</span><span class="si">}</span><span class="s2"> bis </span><span class="si">{</span><span class="n">luecke</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]</span><span class="si">:</span><span class="s2">%d.%m.%Y</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">luecke</span><span class="p">)</span><span class="si">}</span><span class="s2"> Tage"</span><span class="p">)</span>
+</pre></div>
+</div>
+</div>
+<div class="cell_output docutils container">
+<div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Lücke vom 05.06.2011 bis 21.07.2011: 47 Tage
+Lücke vom 19.04.2012 bis 28.05.2012: 40 Tage
+</pre></div>
+</div>
+</div>
+</div>
 </section>
 <section id="lucken-schlieszen-lineare-interpolation">
 <h3>Lücken schließen: lineare Interpolation<a class="headerlink" href="#lucken-schlieszen-lineare-interpolation" title="Link to this heading">#</a></h3>
-<p>Für eine durchgehende Zeitreihe bietet <code class="docutils literal notranslate"><span class="pre">pandas</span></code> die Methode <code class="docutils literal notranslate"><span class="pre">.interpolate()</span></code>. <code class="docutils literal notranslate"><span class="pre">method='linear'</span></code> zieht zwischen den bekannten Punkten eine Gerade. <strong>Wichtig:</strong> Interpolation ist eine <em>Annahme</em> über die fehlenden Werte — keine Messung. Für Hochwasseranalysen solltet Ihr sehr vorsichtig damit sein; für Plots ist sie meist okay.</p>
+<p>Für eine durchgehende Zeitreihe bietet <code class="docutils literal notranslate"><span class="pre">pandas</span></code> die Methode <code class="docutils literal notranslate"><span class="pre">.interpolate()</span></code>. <code class="docutils literal notranslate"><span class="pre">method='linear'</span></code> zieht zwischen den bekannten Punkten eine Gerade. <strong>Wichtig:</strong> Interpolation ist eine <em>Annahme</em> über die fehlenden Werte — keine Messung.</p>
+<p>Entscheidend ist die <strong>Länge der Lücke</strong>. Ein einzelner fehlender Tag lässt sich meist gut schätzen. Unsere beiden Lücken dauern 47 und 40 Tage: Eine Gerade über sechs Wochen unterschlägt jedes Hochwasser in dieser Zeit. Wir füllen sie hier trotzdem, damit Ihr im nächsten Plot seht, was dabei herauskommt. In einer echten Auswertung würdet Ihr solche Lücken offen lassen oder mit den Daten eines Nachbarpegels schließen.</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Original nicht überschreiben — neue Spalte mit interpolierten Werten</span>
-<span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m_interpolated&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">interpolate</span><span class="p">(</span><span class="n">method</span><span class="o">=</span><span class="s1">&#39;linear&#39;</span><span class="p">)</span>
+<span class="n">df</span><span class="p">[</span><span class="s1">'stage_m_interpolated'</span><span class="p">]</span> <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">]</span><span class="o">.</span><span class="n">interpolate</span><span class="p">(</span><span class="n">method</span><span class="o">=</span><span class="s1">'linear'</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Fehlende Werte nach Interpolation:&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m_interpolated&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+<span class="nb">print</span><span class="p">(</span><span class="s2">"Fehlende Werte nach Interpolation:"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="n">df</span><span class="p">[</span><span class="s1">'stage_m_interpolated'</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -1883,18 +1948,18 @@ Erste Zeilen mit Lücken:
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Original (Punkte) und interpolierte Version (Linie) im Vergleich</span>
 <span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span> <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">12</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
 
-<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">],</span>
-        <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Original (mit Lücken)&#39;</span><span class="p">,</span>
-        <span class="n">marker</span><span class="o">=</span><span class="s1">&#39;.&#39;</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s1">&#39;None&#39;</span><span class="p">,</span> <span class="n">markersize</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;blue&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.6</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m_interpolated&#39;</span><span class="p">],</span>
-        <span class="n">label</span><span class="o">=</span><span class="s1">&#39;Linear interpoliert&#39;</span><span class="p">,</span>
-        <span class="n">linestyle</span><span class="o">=</span><span class="s1">&#39;-&#39;</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">&#39;red&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.8</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">],</span>
+        <span class="n">label</span><span class="o">=</span><span class="s1">'Original (mit Lücken)'</span><span class="p">,</span>
+        <span class="n">marker</span><span class="o">=</span><span class="s1">'.'</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s1">'None'</span><span class="p">,</span> <span class="n">markersize</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'blue'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.6</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">plot</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">df</span><span class="p">[</span><span class="s1">'stage_m_interpolated'</span><span class="p">],</span>
+        <span class="n">label</span><span class="o">=</span><span class="s1">'Linear interpoliert'</span><span class="p">,</span>
+        <span class="n">linestyle</span><span class="o">=</span><span class="s1">'-'</span><span class="p">,</span> <span class="n">color</span><span class="o">=</span><span class="s1">'red'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.8</span><span class="p">)</span>
 
-<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">&#39;Datum&#39;</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s1">&#39;Wasserstand [m]&#39;</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;Vergleich: Original vs. interpolierte Wasserstandsdaten&#39;</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">14</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s1">'Datum'</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="s1">'Wasserstand [m]'</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">12</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">'Vergleich: Original vs. interpolierte Wasserstandsdaten'</span><span class="p">,</span> <span class="n">size</span><span class="o">=</span><span class="mi">14</span><span class="p">)</span>
 <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">()</span>
-<span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s1">&#39;--&#39;</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.6</span><span class="p">)</span>
+<span class="n">ax</span><span class="o">.</span><span class="n">grid</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">linestyle</span><span class="o">=</span><span class="s1">'--'</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">0.6</span><span class="p">)</span>
 
 <span class="n">fig</span><span class="o">.</span><span class="n">tight_layout</span><span class="p">()</span>
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -1902,7 +1967,7 @@ Erste Zeilen mit Lücken:
 </div>
 </div>
 <div class="cell_output docutils container">
-<img alt="../../_images/eb50e4a4753f98c157cff716f7eb5752f30222eb22b5cb3d3ec4ec022c121e89.png" src="../../_images/eb50e4a4753f98c157cff716f7eb5752f30222eb22b5cb3d3ec4ec022c121e89.png" />
+<img alt="Gemessene Wasserstände als Punkte und die linear interpolierte Reihe als Linie, die auch die Lücken überbrückt" src="../../_images/dc7211cc33cdee751b39ade5cb294fb732e53337a55de3cb0b6f80d5a641b596.png" />
 </div>
 </div>
 </section>
@@ -1917,7 +1982,7 @@ Erste Zeilen mit Lücken:
 <li><p><strong>Fehlende Werte zählen</strong> (<code class="docutils literal notranslate"><span class="pre">isnull().sum()</span></code>) und ggf. füllen (<code class="docutils literal notranslate"><span class="pre">interpolate</span></code>).</p></li>
 <li><p><strong>Visualisieren</strong> mit <code class="docutils literal notranslate"><span class="pre">matplotlib</span></code>, um Auffälligkeiten zu sehen, die in reinen Zahlen untergehen.</p></li>
 </ol>
-<p>Das ist genau der Ablauf, den Ihr in Übung 1 selbst durchführen werdet — mit einem anderen Datensatz.</p>
+<p>Diesen Ablauf braucht Ihr in der Hausarbeit wieder — dort mit Niederschlags- und Abflussdaten.</p>
 <blockquote>
 <div><p><strong>Mini-Reflexion:</strong> Schreibt in ein, zwei Sätzen auf (als Kommentar in einer neuen Codezelle oder im Moodle-Forum): <em>Welcher Schritt war hier der Moment, an dem ein erfahrener Analyst gemerkt hätte „da stimmt etwas nicht”, ohne den Code auszuführen?</em> (Hinweis: die Antwort hat mit <code class="docutils literal notranslate"><span class="pre">describe(include='all')</span></code> zu tun.)</p>
 </div></blockquote>
@@ -1953,7 +2018,7 @@ Erste Zeilen mit Lücken:
 <section id="copilot-aktivieren-einmalig">
 <h2>1. Copilot aktivieren (einmalig)<a class="headerlink" href="#copilot-aktivieren-einmalig" title="Link to this heading">#</a></h2>
 <ol class="arabic simple">
-<li><p>Meldet Euch mit Eurer Uni-Mailadresse für das <strong><a class="reference external" href="https://github.com/education/students">GitHub Student Developer Pack</a></strong> an — darin ist <em>GitHub Copilot Pro</em> kostenlos enthalten.</p></li>
+<li><p>Meldet Euch mit Eurer Uni-Mailadresse bei <strong><a class="reference external" href="https://github.com/education/students">GitHub Education</a></strong> als Studierende an. Nach der Prüfung, die mehrere Tage dauern kann, steht Euch <em>GitHub Copilot Student</em> kostenlos zur Verfügung. Zeigt GitHub Euch nur kostenpflichtige Angebote an, schließt keinen Kauf ab.</p></li>
 <li><p>Installiert in <strong>VS Code</strong> die Extensions <em>Python</em>, <em>Jupyter</em> und <em>GitHub Copilot</em> (+ optional <em>GitHub Copilot Chat</em>).</p></li>
 <li><p>Meldet Euch in VS Code mit Eurem GitHub-Account an (<code class="docutils literal notranslate"><span class="pre">Strg+Umschalt+P</span></code> → <em>„GitHub: Sign in”</em>).</p></li>
 <li><p>Öffnet dieses Notebook in VS Code. Ihr solltet jetzt unten rechts ein kleines Copilot-Icon sehen.</p></li>
@@ -1972,7 +2037,7 @@ Erste Zeilen mit Lücken:
 </ul>
 <p><strong>Prompt-Prinzip für Inline:</strong> Copilot liest Euren <em>umgebenden Code</em> (inkl. Kommentaren!) und vervollständigt basierend darauf. Das heißt: ein präziser <strong>Kommentar vor der Codezeile</strong> ist Euer Prompt.</p>
 <p>Beispiel — probiert das im VS-Code-Editor in einer neuen Zelle:</p>
-<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Plotte das tägliche Minimum und Maximum von df[&#39;stage_m_interpolated&#39;] pro Monat</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="c1"># Plotte das tägliche Minimum und Maximum von df['stage_m_interpolated'] pro Monat</span>
 <span class="c1"># als Flächendiagramm. X-Achse: Datum, Y-Achse: Wasserstand [m].</span>
 </pre></div>
 </div>
@@ -2039,19 +2104,19 @@ Erste Zeilen mit Lücken:
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># Check: wie viele Zeilen verliere ich durch dropna() im Vergleich zu interpolate()?</span>
 <span class="n">n_original</span>      <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="p">)</span>
-<span class="n">n_after_dropna</span>  <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">]))</span>
-<span class="n">n_missing</span>       <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">&#39;stage_m&#39;</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
+<span class="n">n_after_dropna</span>  <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">df</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">]))</span>
+<span class="n">n_missing</span>       <span class="o">=</span> <span class="n">df</span><span class="p">[</span><span class="s1">'stage_m'</span><span class="p">]</span><span class="o">.</span><span class="n">isnull</span><span class="p">()</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Zeilen gesamt:                    </span><span class="si">{</span><span class="n">n_original</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Fehlend in &#39;stage_m&#39;:             </span><span class="si">{</span><span class="n">n_missing</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Zeilen nach dropna(subset=...):   </span><span class="si">{</span><span class="n">n_after_dropna</span><span class="si">}</span><span class="s2">&quot;</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">&quot;Verhältnis: </span><span class="si">{</span><span class="n">n_after_dropna</span><span class="o">/</span><span class="n">n_original</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2"> der Originaldaten bleiben übrig.&quot;</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Zeilen gesamt:                    </span><span class="si">{</span><span class="n">n_original</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Fehlend in 'stage_m':             </span><span class="si">{</span><span class="n">n_missing</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Zeilen nach dropna(subset=...):   </span><span class="si">{</span><span class="n">n_after_dropna</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Verhältnis: </span><span class="si">{</span><span class="n">n_after_dropna</span><span class="o">/</span><span class="n">n_original</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2"> der Originaldaten bleiben übrig."</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
 <div class="cell_output docutils container">
 <div class="output stream highlight-myst-ansi notranslate"><div class="highlight"><pre><span></span>Zeilen gesamt:                    677
-Fehlend in &#39;stage_m&#39;:             87
+Fehlend in 'stage_m':             87
 Zeilen nach dropna(subset=...):   590
 Verhältnis: 87.1% der Originaldaten bleiben übrig.
 </pre></div>
@@ -2071,7 +2136,7 @@ Verhältnis: 87.1% der Originaldaten bleiben übrig.
 <p><strong>Beispiel-Prompt-Vorlage:</strong></p>
 <blockquote>
 <div><p>„Ich bekomme in einem Jupyter-Notebook folgenden Fehler, wenn ich <code class="docutils literal notranslate"><span class="pre">df['Value'].astype(float)</span></code> aufrufe:</p>
-<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="ne">ValueError</span><span class="p">:</span> <span class="n">could</span> <span class="ow">not</span> <span class="n">convert</span> <span class="n">string</span> <span class="n">to</span> <span class="nb">float</span><span class="p">:</span> <span class="s1">&#39;1.47 &#39;</span>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="ne">ValueError</span><span class="p">:</span> <span class="n">could</span> <span class="ow">not</span> <span class="n">convert</span> <span class="n">string</span> <span class="n">to</span> <span class="nb">float</span><span class="p">:</span> <span class="s1">'1.47 '</span>
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">df</span></code> ist ein Pandas DataFrame mit Pegel-Wasserstandsdaten (BRW). Was ist die Ursache, und welche drei Alternativen zum Beheben gibt es (mit ihren jeweiligen Trade-offs)?”</p>
@@ -2132,16 +2197,15 @@ Verhältnis: 87.1% der Originaldaten bleiben übrig.
 </section>
 <section id="ausblick-was-kommt-in-ubung-1">
 <h2>Ausblick — was kommt in Übung 1<a class="headerlink" href="#ausblick-was-kommt-in-ubung-1" title="Link to this heading">#</a></h2>
-<p>In <strong>Übung 1: Hochwasserstatistik mit Python</strong> wendet Ihr genau den Workflow aus Block C auf einen neuen Datensatz an — und geht einen Schritt weiter zu statistischen Methoden (u.a. Pearson-Typ-III-Verteilung). Ihr werdet dort:</p>
+<p>In <strong>Übung 1: Hochwasserstatistik mit Python</strong> arbeitet Ihr mit Jahreshöchstabflüssen und statistischen Methoden (u.a. Pearson-Typ-III-Verteilung). Ihr werdet dort:</p>
 <ul class="simple">
-<li><p>eine neue CSV einlesen und auf Qualität prüfen,</p></li>
 <li><p>statistische Kennwerte berechnen (Mittelwert, Standardabweichung, Schiefe),</p></li>
 <li><p>logarithmische Transformationen anwenden,</p></li>
 <li><p>Jährlichkeiten und Bemessungsabflüsse abschätzen.</p></li>
 </ul>
 <p><strong>Vorbereitung für Übung 1 (5–10 min):</strong></p>
 <ol class="arabic simple">
-<li><p>Aktiviert das <a class="reference external" href="https://github.com/education/students">GitHub Student Developer Pack</a>, falls noch nicht geschehen.</p></li>
+<li><p>Meldet Euch bei <a class="reference external" href="https://github.com/education/students">GitHub Education</a> an, falls noch nicht geschehen.</p></li>
 <li><p>Installiert Copilot in VS Code (siehe Block D.1).</p></li>
 <li><p>Führt in diesem Notebook mindestens einmal <code class="docutils literal notranslate"><span class="pre">Kernel</span> <span class="pre">→</span> <span class="pre">Neu</span> <span class="pre">starten</span> <span class="pre">und</span> <span class="pre">alle</span> <span class="pre">Zellen</span> <span class="pre">ausführen</span></code> aus — wenn das ohne Fehler durchläuft, ist Eure Umgebung bereit.</p></li>
 </ol>
@@ -2162,7 +2226,7 @@ Verhältnis: 87.1% der Originaldaten bleiben übrig.
         },
         kernelOptions: {
             name: "python3",
-            path: "./Notebooks\Einleitung"
+            path: "./Notebooks/Einleitung"
         },
         predefinedOutput: true
     }
@@ -2204,16 +2268,18 @@ Verhältnis: 87.1% der Originaldaten bleiben übrig.
             
             
               
-                <div class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
 
 
-  <div class="sidebar-secondary-item">
-  <div class="page-toc tocsection onthispage">
+  <div class="sidebar-secondary-item"><div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
     <i class="fa-solid fa-list"></i> Contents
   </div>
-  <nav class="bd-toc-nav page-toc">
-    <ul class="visible nav section-nav flex-column">
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Jupyter Notebooks, Python und KI-unterstütztes Programmieren</a><ul class="visible nav section-nav flex-column">
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#">Jupyter Notebooks, Python und KI-unterstütztes Programmieren</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#google-colab-vorbereiten">Google Colab vorbereiten</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#lernziele">Lernziele</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zeitplan-richtwert">Zeitplan (Richtwert)</a></li>
@@ -2221,15 +2287,16 @@ Verhältnis: 87.1% der Originaldaten bleiben übrig.
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#die-rolle-von-ki-in-diesem-kurs">Die Rolle von KI in diesem Kurs</a></li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-b-python-basics-auf-der-kurzstrecke">Block B — Python-Basics auf der Kurzstrecke</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-b-python-basics-auf-der-kurzstrecke">Block B — Python-Basics auf der Kurzstrecke</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#variablen-und-datentypen">1. Variablen und Datentypen</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#type-casting-typen-umwandeln">2. Type-Casting — Typen umwandeln</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#funktionen">3. Funktionen</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#exkurs-interaktive-eingaben-und-formatierte-strings-f-strings">Exkurs: Interaktive Eingaben und formatierte Strings (f-strings)</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#kontrollfluss-if-else">4. Kontrollfluss — <code class="docutils literal notranslate"><span class="pre">if</span></code> / <code class="docutils literal notranslate"><span class="pre">else</span></code></a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#listen-for-schleifen-und-dictionaries">5. Listen, <code class="docutils literal notranslate"><span class="pre">for</span></code>-Schleifen und Dictionaries</a></li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-c-von-der-csv-zur-sauberen-zeitreihe">Block C — Von der CSV zur sauberen Zeitreihe</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-c-von-der-csv-zur-sauberen-zeitreihe">Block C — Von der CSV zur sauberen Zeitreihe</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#bibliotheken-laden">Bibliotheken laden</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#dateipfade-verstehen">Dateipfade verstehen</a><ul class="nav section-nav flex-column">
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#das-aktuelle-arbeitsverzeichnis">Das aktuelle Arbeitsverzeichnis</a></li>
@@ -2250,7 +2317,7 @@ Verhältnis: 87.1% der Originaldaten bleiben übrig.
 </li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-d-arbeiten-mit-github-copilot-und-chat-llms">Block D — Arbeiten mit GitHub Copilot und Chat-LLMs</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-d-arbeiten-mit-github-copilot-und-chat-llms">Block D — Arbeiten mit GitHub Copilot und Chat-LLMs</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copilot-aktivieren-einmalig">1. Copilot aktivieren (einmalig)</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#copilot-inline-der-tab-workflow">2. Copilot Inline — der Tab-Workflow</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#chat-llm-das-dialog-modell">3. Chat-LLM — das Dialog-Modell</a><ul class="nav section-nav flex-column">
@@ -2263,7 +2330,7 @@ Verhältnis: 87.1% der Originaldaten bleiben übrig.
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#datenschutz-und-vertraulichkeit">7. Datenschutz und Vertraulichkeit</a></li>
 </ul>
 </li>
-<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-e-meta-reflexion-checkliste-ausblick">Block E — Meta-Reflexion, Checkliste, Ausblick</a><ul class="visible nav section-nav flex-column">
+<li class="toc-h1 nav-item toc-entry"><a class="reference internal nav-link" href="#block-e-meta-reflexion-checkliste-ausblick">Block E — Meta-Reflexion, Checkliste, Ausblick</a><ul class="pst-show_toc_level nav section-nav flex-column">
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#zusammenfassung">Zusammenfassung</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#checkliste-bevor-ich-ki-code-ubernehme">Checkliste — <em>bevor</em> ich KI-Code übernehme</a></li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#ausblick-was-kommt-in-ubung-1">Ausblick — was kommt in Übung 1</a></li>
@@ -2318,8 +2385,8 @@ By Dan Kovacek & Gregor Johnen (German adaptation and translation)
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="../../_static/scripts/bootstrap.js?digest=dfe6caa3a7d634c4db9b"></script>
-<script src="../../_static/scripts/pydata-sphinx-theme.js?digest=dfe6caa3a7d634c4db9b"></script>
+  <script defer src="../../_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
