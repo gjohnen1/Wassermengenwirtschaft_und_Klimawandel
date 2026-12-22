@@ -78,7 +78,7 @@ Das Jupyter-Book ist in Kapitel und Abschnitte gegliedert, die in `_toc.yml` def
 Für Eure Arbeit sind diese Ordner relevant:
 
 - `Inhalt/Notebooks/` — die interaktiven Notebooks (`Einleitung/`, `Uebung_X/`, `Hausarbeit/`).
-- `Inhalt/Notebook_Daten/` — Datensätze für Übungen und Hausarbeit.
+- `Inhalt/Notebook_Daten/` — Datensätze für die Übungen. Die Daten der Hausarbeit liegen neben ihrem Notebook in `Inhalt/Notebooks/Hausarbeit/daten/`.
 - `Inhalt/Projekt_Daten/` — zusätzliche Datensätze, die in einzelnen Notebooks verwendet werden.
 
 ## Wenn es hakt
