@@ -1,1 +1,3 @@
 .ipynb_checkpoints
+# Ergebnisblatt, das das Notebook beim Ausfuehren schreibt
+ergebnis_gruppe_*.csv

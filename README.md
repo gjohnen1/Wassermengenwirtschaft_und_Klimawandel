@@ -22,9 +22,9 @@ Die Gliederung ist in [`Inhalt/_toc.yml`](Inhalt/_toc.yml) definiert:
 - **Übung 01** — Hochwasserstatistik
 - **Übung 02** — Wehrbedienungsplan
 - **RTC Blue River** — Speicherbewirtschaftung mit RTC-Tools am Beispiel Blue River
-- **Hausarbeit** — Abschließendes Projekt
+- **Hausarbeit** — Durchlass am Hesperbach: Niederschlag-Abfluss-Modell mit Messdaten, Bericht und Kolloquium
 
-Inhalte liegen unter [`Inhalt/Notebooks/`](Inhalt/Notebooks), Datensätze unter [`Inhalt/Notebook_Daten/`](Inhalt/Notebook_Daten) und [`Inhalt/Projekt_Daten/`](Inhalt/Projekt_Daten).
+Inhalte liegen unter [`Inhalt/Notebooks/`](Inhalt/Notebooks), Datensätze unter [`Inhalt/Notebook_Daten/`](Inhalt/Notebook_Daten) und [`Inhalt/Projekt_Daten/`](Inhalt/Projekt_Daten). Die Daten der Hausarbeit liegen neben ihrem Notebook in [`Inhalt/Notebooks/Hausarbeit/daten/`](Inhalt/Notebooks/Hausarbeit/daten).
 
 ## Lokale Einrichtung
 
