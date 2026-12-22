@@ -1,7 +1,7 @@
 # Book settings
 # Learn more at https://jupyterbook.org/customize/config.html
 
-title: Wasserwirtschaft und Klimawandel
+title: Wassermengenwirtschaft und Klimawandel
 author: Dan Kovacek & Gregor Johnen (German adaptation and translation)
 logo: img/logo_claim_en_rgb_72dpi.png
 
@@ -21,6 +21,8 @@ execute:
   # rtc-tools subprocess calls + plotly figure rendering can exceed the
   # default 30 s per-cell timeout, especially on cold starts.
   timeout: 120
+  # Warnungen nennen Pfade des Rechners, der das Buch baut, und helfen auf der Webseite nicht.
+  stderr_output: remove
 
 # Define the name of the latex output file for PDF builds
 latex:

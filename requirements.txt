@@ -1,6 +1,6 @@
-# recommended python version: 3.10
+# recommended python version: 3.13 (3.10 wird seit Oktober 2026 nicht mehr gepflegt)
 bokeh
-numpy>=1.26.4,<2  # <2 wg. pysheds; >=1.26.4 satisfies music21/Colab
+numpy>=1.26.4,<2.4  # pysheds 0.5 nutzt np.in1d, das NumPy 2.4 entfernt hat
 pandas
 scipy
 matplotlib
@@ -10,13 +10,12 @@ jupyter_bokeh
 ipykernel
 ipywidgets
 jupyter
-jupyter-book
+jupyter-book<2  # Version 2 braucht myst.yml statt _config.yml und _toc.yml
 ghp-import
 plotly
-dash
 
 # RTC-Tools stack for Inhalt/Notebooks/RTC_BlueRiver/BlueRiver_RTC.ipynb
-# (rtc-tools requires casadi >=3.6.3, !=3.6.6, <3.8 — pulled transitively)
+# (casadi und pymoca kommen als Abhängigkeiten von rtc-tools mit)
 rtc-tools
 rtc-tools-channel-flow
 rtc-tools-interface

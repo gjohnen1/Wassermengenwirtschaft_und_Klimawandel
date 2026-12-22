@@ -27,7 +27,7 @@ Dieser Weg ist auf Dauer der stabilste und erlaubt Euch die Nutzung von GitHub C
 **2. Umgebung und Pakete einrichten.** Klont oder ladet dieses Repository herunter und installiert die benötigten Pakete in einer eigenen Conda-Umgebung. In der Anaconda Prompt (Windows) bzw. im Terminal (macOS/Linux) im Projektverzeichnis:
 
 ```bash
-conda create -n wbw python=3.10
+conda create -n wbw python=3.13
 conda activate wbw
 pip install -r requirements.txt
 ```
@@ -42,7 +42,7 @@ conda --version
 jupyter --version
 ```
 
-Es sollten Versionsnummern angezeigt werden (Python ≥ 3.10).
+Es sollten Versionsnummern angezeigt werden (Python 3.13).
 
 **5. Kurs öffnen.** In VS Code: `Datei → Ordner öffnen` → Projektverzeichnis wählen → das Einführungsnotebook unter `Inhalt/Notebooks/Einleitung/Einfuehrung_Datenimport.ipynb` doppelklicken. Beim ersten Öffnen fragt VS Code nach einem Kernel — wählt die eben angelegte Umgebung `wbw`.
 
@@ -60,9 +60,9 @@ Die Notebooks können „in der Cloud" mit [Binder](https://mybinder.org/) ausge
 
 ## Schritt 2: GitHub Copilot aktivieren
 
-In diesem Kurs arbeitet Ihr explizit mit einem KI-Assistenten. Unser Default ist **GitHub Copilot**, weil er über das kostenlose Studierendenprogramm von GitHub zugänglich ist und sich nahtlos in VS Code integriert.
+In diesem Kurs arbeitet Ihr explizit mit einem KI-Assistenten. Unser Default ist **GitHub Copilot**, weil er für verifizierte Studierende kostenlos ist und sich nahtlos in VS Code integriert.
 
-1. Meldet Euch mit Eurer Uni-E-Mail-Adresse für das [GitHub Student Developer Pack](https://github.com/education/students) an. Darin ist **GitHub Copilot Pro** kostenlos enthalten, solange Ihr eingeschrieben seid. Die Freischaltung kann 1–2 Tage dauern — plant das ein.
+1. Meldet Euch mit Eurer Uni-E-Mail-Adresse bei [GitHub Education](https://github.com/education/students) als Studierende an. Nach der Prüfung steht Euch **GitHub Copilot Student** kostenlos zur Verfügung. Das Sprachmodell wählt Copilot in diesem Angebot selbst. Die Freischaltung kann mehrere Tage dauern — plant das ein. Zeigt GitHub Euch nur kostenpflichtige Angebote an, schließt keinen Kauf ab.
 2. Installiert in VS Code die Extensions *GitHub Copilot* und *GitHub Copilot Chat*.
 3. Meldet Euch in VS Code mit Eurem GitHub-Account an: `Strg+Umschalt+P` → `GitHub: Sign in`.
 4. Prüft die Freischaltung: in einer Codezelle einen Kommentar schreiben (z.B. `# Wasserstand aus CSV einlesen`) und ein paar Zeilen Platz lassen — nach kurzer Zeit sollten graue Vorschläge erscheinen.
@@ -92,14 +92,14 @@ Für Eure Arbeit sind diese Ordner relevant:
 Am Anfang kann die Vielzahl neuer Konzepte beim Erlernen einer Programmiersprache überwältigend wirken — fast jeder kennt dieses Gefühl:
 
 ![Die gute Nachricht ist, wenn diese erste Hürde überwunden ist, schwindet auch die Angst](img/wave_smash.gif)
-(Quelle: [Gfycat.com](https://gfycat.com/))
+(Quelle: Gfycat, der Dienst ist inzwischen eingestellt)
 
 Das Internet ist voll von hervorragenden Lernressourcen. Ein paar Empfehlungen:
 
 - [Wie führt man Code in einem Notebook aus](https://nbviewer.org/github/jupyter/notebook/blob/main/docs/source/examples/Notebook/Running%20Code.ipynb) — Grundlagen der Jupyter-Bedienung.
 - [Matplotlib](http://nbviewer.ipython.org/github/jrjohansson/scientific-python-lectures/blob/master/Lecture-4-Matplotlib.ipynb) — Einstieg in die meistgenutzte Plot-Bibliothek.
 - [Einführung in Python](https://nbviewer.org/github/ehmatthes/intro_programming/blob/master/notebooks/index.ipynb) — kompletter Einführungskurs als Notebook.
-- [Markdown-Grundlagen](markdown.md) — für die Formatierung der Textzellen in Euren eigenen Notebooks.
+- [Markdown-Grundlagen](https://www.markdownguide.org/basic-syntax/) — für die Formatierung der Textzellen in Euren eigenen Notebooks.
 - Eine umfassende Liste empfehlenswerter Jupyter-Beispiele findet Ihr im [Jupyter-Wiki](https://github.com/jupyter/jupyter/wiki).
 
 ## Lizenz

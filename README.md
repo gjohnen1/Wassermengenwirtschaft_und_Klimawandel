@@ -19,19 +19,19 @@ Dieses README richtet sich an **Lehrende, Fork-Interessierte und Entwickelnde**,
 Die Gliederung ist in [`Inhalt/_toc.yml`](Inhalt/_toc.yml) definiert:
 
 - **Einleitung** — Einführung in Jupyter, Python und KI-unterstütztes Programmieren
-- **Übung 01** — Hydrologische Zeitreihenanalyse
-- **Übung 02** — Aufbauende Datenanalyse
-- **RTC Blue River** — Real-Time-Control am Beispiel Blue River
+- **Übung 01** — Hochwasserstatistik
+- **Übung 02** — Wehrbedienungsplan
+- **RTC Blue River** — Speicherbewirtschaftung mit RTC-Tools am Beispiel Blue River
 - **Hausarbeit** — Abschließendes Projekt
 
 Inhalte liegen unter [`Inhalt/Notebooks/`](Inhalt/Notebooks), Datensätze unter [`Inhalt/Notebook_Daten/`](Inhalt/Notebook_Daten) und [`Inhalt/Projekt_Daten/`](Inhalt/Projekt_Daten).
 
 ## Lokale Einrichtung
 
-Empfohlen ist eine dedizierte Conda-Umgebung mit Python 3.10 (Abhängigkeiten werden über `pip` in diese Umgebung installiert):
+Empfohlen ist eine dedizierte Conda-Umgebung mit Python 3.13 (Abhängigkeiten werden über `pip` in diese Umgebung installiert):
 
 ```bash
-conda create -n wbw python=3.10
+conda create -n wbw python=3.13
 conda activate wbw
 pip install -r requirements.txt
 ```
@@ -46,7 +46,7 @@ jupyter notebook
 
 Die Notebooks befinden sich unter `Inhalt/Notebooks/`.
 
-> **Hinweis:** Der Umgebungsname `wbw` ist mit dem im Vorwort für Studierende konsistent. Wer bereits eine Umgebung `wasserbuch` aus älteren Versionen hat, kann diese weiter nutzen.
+> **Hinweis:** Der Umgebungsname `wbw` ist mit dem im Vorwort für Studierende konsistent. Wer bereits eine Umgebung `wasserbuch` aus älteren Versionen hat, kann diese weiter nutzen. Umgebungen mit Python 3.10 legt Ihr besser neu an, denn diese Version wird seit Oktober 2026 nicht mehr gepflegt.
 
 ## Interaktive Ausführung ohne lokale Installation
 
@@ -58,7 +58,7 @@ Alternativ lässt sich jedes Notebook in [Google Colab](https://colab.research.g
 
 ## Buch kompilieren und veröffentlichen
 
-Das Buch wird mit [Jupyter Book](https://jupyterbook.org/) aus dem Ordner `Inhalt/` gebaut:
+Das Buch wird mit [Jupyter Book](https://jupyterbook.org/v1/intro.html) Version 1 aus dem Ordner `Inhalt/` gebaut:
 
 ```bash
 jupyter-book build Inhalt/
@@ -70,7 +70,7 @@ Der statische HTML-Export liegt anschließend unter `Inhalt/_build/html/`. Zur V
 ghp-import -n -p -f Inhalt/_build/html
 ```
 
-Weitere Hinweise: [Jupyter-Book-Dokumentation zu GitHub Pages](https://jupyterbook.org/publish/gh-pages.html).
+Weitere Hinweise: [Jupyter-Book-Dokumentation zu GitHub Pages](https://jupyterbook.org/v1/publish/gh-pages.html).
 
 ## Mitwirken
 

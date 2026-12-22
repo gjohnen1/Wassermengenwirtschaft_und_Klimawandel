@@ -1,18 +1,18 @@
 format: jb-book
 root: Einleitung
 parts:
-- caption: EINLEITUNG
+- caption: Einleitung
   chapters:
   - file: Notebooks/Einleitung/Einfuehrung_Datenimport
-- caption: UEBUNG 01
+- caption: "Übung 01: Hochwasserstatistik"
   chapters:
   - file: Notebooks/Uebung_1/Uebung_1
-- caption: UEBUNG 02
+- caption: "Übung 02: Wehrbedienungsplan"
   chapters:
   - file: Notebooks/Uebung_2/Uebung_2
-- caption: RTC BLUE RIVER
+- caption: "RTC Blue River: Speicherbewirtschaftung"
   chapters:
   - file: Notebooks/RTC_BlueRiver/BlueRiver_RTC
-- caption: HAUSARBEIT
+- caption: Hausarbeit
   chapters:
   - file: Notebooks/Hausarbeit/Hausarbeit
