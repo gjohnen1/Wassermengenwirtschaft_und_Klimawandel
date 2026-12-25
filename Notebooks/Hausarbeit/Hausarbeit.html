@@ -933,10 +933,10 @@ Einzugsgebiet amtlich:         7.87 km²
 <h2>Schritt 3: Modell an Ereignis A anpassen<a class="headerlink" href="#schritt-3-modell-an-ereignis-a-anpassen" title="Link to this heading">#</a></h2>
 <section id="wie-viel-regen-flieszt-ab">
 <h3>Wie viel Regen fließt ab?<a class="headerlink" href="#wie-viel-regen-flieszt-ab" title="Link to this heading">#</a></h3>
-<p>Der Bach führt schon vor dem Regen Wasser. Diesen Grundabfluss trennt ihr mit einer Geraden vom ersten zum letzten Wert ab. Der Rest ist der Direktabfluss. Geteilt durch die Fläche des Gebiets wird daraus eine Höhe in mm, der wirksame Regen <span class="math notranslate nohighlight">\(N_{eff}\)</span>. Der <strong>Abflussbeiwert</strong> vergleicht ihn mit dem gesamten Regen <span class="math notranslate nohighlight">\(N\)</span> (Vorlesung 4, Folie 17):</p>
+<p>Der Bach führt schon vor dem Regen Wasser. Diesen Grundabfluss trennt ihr mit einer Geraden vom ersten zum letzten Wert ab. Der Rest ist der Direktabfluss. Geteilt durch die Fläche des Gebiets wird daraus eine Höhe in mm, der wirksame Regen <span class="math notranslate nohighlight">\(N_{eff}\)</span>. Der <strong>Abflussbeiwert</strong> vergleicht ihn mit dem gesamten Regen <span class="math notranslate nohighlight">\(N\)</span> (Vorlesung 4, Folien 22 und 23):</p>
 <div class="math notranslate nohighlight">
 \[\psi = \frac{N_{eff}}{N}\]</div>
-<p>Das <strong>CN-Verfahren</strong> (Folien 18 und 19) beschreibt dasselbe Wasser anders. Hier steigt der abfließende Anteil mit der Regenmenge:</p>
+<p>Das <strong>CN-Verfahren</strong> (Folien 24 bis 28) beschreibt dasselbe Wasser anders. Hier steigt der abfließende Anteil mit der Regenmenge:</p>
 <div class="math notranslate nohighlight">
 \[N_{eff} = \frac{(N - 0{,}2\,S)^2}{N + 0{,}8\,S} \qquad\text{mit}\qquad S = 254 \left(\frac{100}{CN} - 1\right)\]</div>
 <p>Aus dem gemessenen Regen und Abfluss lässt sich CN zurückrechnen. Für Ereignis A liefern beide Kennwerte dieselbe Abflussmenge. Der Unterschied zeigt sich erst, wenn ihr sie auf anderen Regen übertragt. Innerhalb eines Ereignisses verteilt das Modell den Verlust in beiden Fällen gleichmäßig.</p>
@@ -983,7 +983,7 @@ Abflussbeiwert 0.13, CN 66
 </section>
 <section id="wie-lange-halt-das-gebiet-das-wasser-zuruck">
 <h3>Wie lange hält das Gebiet das Wasser zurück?<a class="headerlink" href="#wie-lange-halt-das-gebiet-das-wasser-zuruck" title="Link to this heading">#</a></h3>
-<p>Mit Fließzeiten allein werden die Wellen zu spitz. Deshalb läuft das Wasser noch durch einen <strong>Einzellinearspeicher</strong>: Sein Abfluss ist proportional zum Inhalt <span class="math notranslate nohighlight">\(V\)</span>, also <span class="math notranslate nohighlight">\(Q = V/k\)</span> (Folien 33 und 34). Ohne Zufluss sinkt der Abfluss mit <span class="math notranslate nohighlight">\(e^{-t/k}\)</span>. Auf einer logarithmischen Achse ist das eine Gerade. Folie 35 liest daran die Speicherkonstante <span class="math notranslate nohighlight">\(k\)</span> ab:</p>
+<p>Mit Fließzeiten allein werden die Wellen zu spitz. Deshalb läuft das Wasser noch durch einen <strong>Einzellinearspeicher</strong>: Sein Abfluss ist proportional zum Inhalt <span class="math notranslate nohighlight">\(V\)</span>, also <span class="math notranslate nohighlight">\(Q = V/k\)</span> (Folien 37 und 38). Ohne Zufluss sinkt der Abfluss mit <span class="math notranslate nohighlight">\(e^{-t/k}\)</span>. Auf einer logarithmischen Achse ist das eine Gerade. Folie 39 liest daran die Speicherkonstante <span class="math notranslate nohighlight">\(k\)</span> ab:</p>
 <div class="math notranslate nohighlight">
 \[k = \frac{t_2 - t_1}{\ln Q_1 - \ln Q_2}\]</div>
 <div class="cell docutils container">
